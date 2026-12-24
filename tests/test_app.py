@@ -59,3 +59,36 @@ def test_assistant_is_kept_between_questions(monkeypatch):
         assert not app.exception and any(m.value == f"Answer to {question}" for m in app.markdown)
     st.cache_resource.clear()
     assert asked == ["one", "two"] and len(made) == 1
+
+
+def test_retried_error_is_labelled_and_hidden(monkeypatch):
+    import streamlit as st
+
+    from criciq import agent
+
+    steps = [
+        {"tool": "run_sql", "input": {"sql": "SELECT bad"}, "output": '{"error": "Binder Error"}'},
+        {"tool": "run_sql", "input": {"sql": "SELECT good"}, "output": '{"rows": [{"wickets": 67}]}'},
+        {"tool": "matchup", "input": {"batter": "x"}, "output": '{"error": "No such player"}'},
+    ]
+
+    class FakeAgent:
+        def __init__(self, engine):
+            pass
+
+        def ask(self, question):
+            return agent.Answer("Done", steps)
+
+    st.cache_resource.clear()
+    monkeypatch.setenv("GEMINI_API_KEY", "test")
+    monkeypatch.setattr(agent, "Agent", FakeAgent)
+    app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=60).run()
+    app.text_input[1].set_value("one")
+    next(b for b in app.button if b.label == "Ask").click().run()
+    st.cache_resource.clear()
+    assert not app.exception
+    labels, code = [m.value for m in app.markdown], [c.value for c in app.code]
+    assert "**run_sql** (failed, then retried)" in labels and "**run_sql**" in labels
+    assert "**matchup** (failed)" in labels
+    assert not any("Binder Error" in c for c in code)
+    assert any("67" in c for c in code) and any("No such player" in c for c in code)

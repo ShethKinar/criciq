@@ -337,13 +337,17 @@ def ask_tab():
         with st.expander(
             f"How it found this ({len(answer.steps)} tool call{'s' if len(answer.steps) > 1 else ''})"
         ):
-            for s in answer.steps:
-                st.markdown(f"**{s['tool']}**")
+            for i, s in enumerate(answer.steps):
+                failed = "error" in json.loads(s["output"])
+                retried = failed and any(later["tool"] == s["tool"] for later in answer.steps[i + 1 :])
+                label = " (failed, then retried)" if retried else " (failed)" if failed else ""
+                st.markdown(f"**{s['tool']}**{label}")
                 st.code(
                     s["input"].get("sql") or json.dumps(s["input"], indent=1),
                     language="sql" if "sql" in s["input"] else "json",
                 )
-                st.code(s["output"][:1500], language="json")
+                if not retried:  # the retry below shows the result, so the raw error is only noise
+                    st.code(s["output"][:1500], language="json")
 
 
 def quality_tab():

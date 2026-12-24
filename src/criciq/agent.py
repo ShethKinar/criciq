@@ -45,6 +45,8 @@ balls(match_id, innings, seq, over 0-19, batting_team, bowling_team, batter, bat
 batting(match_id, season, date, innings, team, opponent, player_id, player, runs, balls, fours, sixes, dismissed BOOL)
 bowling(match_id, season, date, innings, team, opponent, player_id, player, balls, runs_conceded, wickets)
 players(player_id, player, matches, last_match)
+Different players can share a name, so join and group by player_id, batter_id or bowler_id, never by name alone, and
+show the name with any_value(), e.g. SELECT any_value(bowler) ... GROUP BY bowler_id.
 Names are scorecard style: 'V Kohli', 'JJ Bumrah', 'MS Dhoni', 'RG Sharma'. Teams use current names, e.g.
 'Royal Challengers Bengaluru', 'Delhi Capitals', 'Punjab Kings'. Strike rate = 100*sum(runs)/sum(balls).
 Economy = 6*sum(runs_conceded)/sum(balls). Overs in the balls table start at 0, so the death overs are 15 to 19."""
