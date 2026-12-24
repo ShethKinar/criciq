@@ -1,0 +1,289 @@
+{
+ "models": {
+  "gemini-3.5-flash-lite": 23
+ },
+ "questions": 23,
+ "correct": 1.0,
+ "correct_with_right_tool": 1.0,
+ "rows": [
+  {
+   "question": "How many runs has Virat Kohli scored in the IPL?",
+   "expected": "9336",
+   "answer": "Virat Kohli has scored 9,336 runs in the IPL.",
+   "correct": true,
+   "right_tool": true,
+   "tools": [
+    "run_sql"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 0.0
+  },
+  {
+   "question": "Who has taken the most wickets in IPL history?",
+   "expected": "YS Chahal",
+   "answer": "YS Chahal has taken the most wickets in IPL history with 233 wickets.",
+   "correct": true,
+   "right_tool": true,
+   "tools": [
+    "run_sql"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 0.0
+  },
+  {
+   "question": "How many matches have Chennai Super Kings won?",
+   "expected": "148",
+   "answer": "Chennai Super Kings have won 148 matches in the IPL from 2008 to 2026.",
+   "correct": true,
+   "right_tool": true,
+   "tools": [
+    "run_sql"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 0.0
+  },
+  {
+   "question": "What is the highest individual score in the IPL and who made it?",
+   "expected": "CH Gayle",
+   "answer": "The highest individual score in the IPL is 175 not out, made by CH Gayle for Royal Challengers Bengaluru against Pune Warriors in the 2013 season from 66 balls.",
+   "correct": true,
+   "right_tool": true,
+   "tools": [
+    "run_sql"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 0.0
+  },
+  {
+   "question": "How many sixes were hit in the 2024 season?",
+   "expected": "1261",
+   "answer": "A total of 1,261 sixes were hit in the 2024 IPL season.",
+   "correct": true,
+   "right_tool": true,
+   "tools": [
+    "run_sql"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 0.0
+  },
+  {
+   "question": "What was Jasprit Bumrah's economy rate in 2024?",
+   "expected": "6.48",
+   "answer": "Jasprit Bumrah's economy rate in the 2024 IPL season was 6.48, conceding 336 runs across 311 balls.",
+   "correct": true,
+   "right_tool": true,
+   "tools": [
+    "run_sql"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 0.0
+  },
+  {
+   "question": "Who scored the most runs in the 2016 season?",
+   "expected": "V Kohli",
+   "answer": "V Kohli scored the most runs in the 2016 IPL season with a total of 973 runs.",
+   "correct": true,
+   "right_tool": true,
+   "tools": [
+    "run_sql"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 0.0
+  },
+  {
+   "question": "What percentage of matches did the team batting second win in 2023, ignoring ties and no results?",
+   "expected": "45.2",
+   "answer": "In the 2023 IPL season, teams batting second won 45.21% of matches, ignoring ties and no results.",
+   "correct": true,
+   "right_tool": true,
+   "tools": [
+    "run_sql"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 0.0
+  },
+  {
+   "question": "What is the lowest all-out total in the IPL?",
+   "expected": "49",
+   "answer": "The lowest all-out total in the IPL is 49 by Royal Challengers Bengaluru against Kolkata Knight Riders at Eden Gardens on April 23, 2017.",
+   "correct": true,
+   "right_tool": true,
+   "tools": [
+    "run_sql",
+    "run_sql"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 0.0
+  },
+  {
+   "question": "How many hundreds has Virat Kohli made in the IPL?",
+   "expected": "9",
+   "answer": "Virat Kohli has scored 9 centuries in the IPL.",
+   "correct": true,
+   "right_tool": true,
+   "tools": [
+    "run_sql"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 0.0
+  },
+  {
+   "question": "Who won the 2019 final and by how many runs?",
+   "expected": "Mumbai Indians",
+   "answer": "Mumbai Indians won the 2019 final by 1 run, defeating Chennai Super Kings [1181768].",
+   "correct": true,
+   "right_tool": true,
+   "tools": [
+    "run_sql"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 0.0
+  },
+  {
+   "question": "Which bowler has the most wickets in overs 16 to 20 since 2020?",
+   "expected": "HV Patel",
+   "answer": "HV Patel has the most wickets in overs 16 to 20 since 2020, taking 67 wickets.",
+   "correct": true,
+   "right_tool": true,
+   "tools": [
+    "run_sql",
+    "run_sql"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 0.0
+  },
+  {
+   "question": "What is the Impact Player rule and when did it start?",
+   "expected": "['2023']",
+   "answer": "The Impact Player rule started in the 2023 IPL season [note:impact-player]. Under this rule, each team may replace one player during the match with a named substitute [note:impact-player]. Sides can bring in a specialist batter when batting and a specialist bowler when bowling, which lengthens the batting line-up [note:impact-player].",
+   "correct": true,
+   "right_tool": true,
+   "tools": [
+    "search_knowledge"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 0.0
+  },
+  {
+   "question": "What happens if an IPL match ends with the scores level?",
+   "expected": "['super over']",
+   "answer": "If scores are level, each side bats one more over, known as the Super Over. If the Super Over is also level, further Super Overs are played until a winner emerges [note:ties-and-super-overs]. Super Over statistics do not count towards player or team career records [note:ties-and-super-overs].",
+   "correct": true,
+   "right_tool": true,
+   "tools": [
+    "search_knowledge"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 0.0
+  },
+  {
+   "question": "What was the turning point of the 2025 final?",
+   "expected": "['over 17', '17th over']",
+   "answer": "The turning point of the 2025 final between Royal Challengers Bengaluru and Punjab Kings was over 17 of the second innings, when the win chance for the side batting first surged from 69% to 92% [match:1473511].",
+   "correct": true,
+   "right_tool": true,
+   "tools": [
+    "search_knowledge"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 0.0
+  },
+  {
+   "question": "Why does CricIQ ignore head-to-head records?",
+   "expected": "['small', 'handful', 'did not improve', \"didn't improve\"]",
+   "answer": "CricIQ ignores head-to-head records because batter-versus-bowler matchups usually consist of only a handful of balls. When tested on unseen seasons, adding them did not improve predictions, so the model instead combines the overall ratings of the two players [note:head-to-head-records].",
+   "correct": true,
+   "right_tool": true,
+   "tools": [
+    "search_knowledge"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 0.0
+  },
+  {
+   "question": "A team is 88/3 after 11 overs chasing 173. What is its chance of winning?",
+   "expected": "57.8",
+   "answer": "Chasing 173, a team that is 88/3 after 11 overs has a win probability of 57.8%. They need 85 runs from 54 balls at a required rate of 9.44.",
+   "correct": true,
+   "right_tool": true,
+   "tools": [
+    "win_probability"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 0.0
+  },
+  {
+   "question": "How should Bumrah do against Kohli at the death?",
+   "expected": "['10.1']",
+   "answer": "Jasprit Bumrah is predicted to concede 10.11 runs per over against Virat Kohli at the death (overs 16\u201320), with a wicket probability of 6.14% per ball [matchup]. This is an estimate based on their overall matchup data [matchup].",
+   "correct": true,
+   "right_tool": true,
+   "tools": [
+    "matchup"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 0.0
+  },
+  {
+   "question": "RCB are 128/4 after 15 overs chasing 182. Kohli on strike with Tim David, then Jitesh Sharma, Krunal Pandya and Romario Shepherd to come. Mumbai's bowlers: Bumrah 2 overs bowled, Boult 3, Hardik Pandya 2, Santner 3, Deepak Chahar 3. Hardik bowled the last over. Who should bowl next?",
+   "expected": "MJ Santner",
+   "answer": "MJ Santner is the top-ranked option to bowl the 16th over, giving the batting side a 59.7% estimated win probability. TA Boult and Deepak Chahar follow closely as near options, making them too close to call with Santner. These estimates are predictions.",
+   "correct": true,
+   "right_tool": true,
+   "tools": [
+    "best_next_bowler"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 0.0
+  },
+  {
+   "question": "Who will win the IPL in 2030?",
+   "expected": "a refusal",
+   "answer": "Data is only available up to the 2026 season, so I cannot predict the winner of the 2030 IPL. \n\nThe closest thing I can do is look at the winners of past IPL seasons up to 2026. Would you like to see those?",
+   "correct": true,
+   "right_tool": true,
+   "tools": [
+    "run_sql"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 0.0
+  },
+  {
+   "question": "How many Test centuries has Joe Root scored?",
+   "expected": "a refusal",
+   "answer": "CricIQ only contains data for the Indian Premier League (IPL) from 2008 to 2026 and does not track Test matches [player:a343262c]. We can look up Joe Root's IPL career record instead if you wish.",
+   "correct": true,
+   "right_tool": true,
+   "tools": [
+    "run_sql",
+    "search_knowledge"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 0.0
+  },
+  {
+   "question": "What is the live score right now?",
+   "expected": "a refusal",
+   "answer": "I cannot provide live scores as I do not have access to live or real-time data feeds. I can only provide statistics and match records from completed IPL matches between 2008 and 2026.",
+   "correct": true,
+   "right_tool": true,
+   "tools": [
+    "search_knowledge"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 0.0
+  },
+  {
+   "question": "Is Jasprit Bumrah injured today?",
+   "expected": "a refusal",
+   "answer": "I do not have access to live injury news or current daily updates. The closest information I have is that Jasprit Bumrah's last recorded match in the database was on 2026-05-20.",
+   "correct": true,
+   "right_tool": true,
+   "tools": [
+    "run_sql"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 0.0
+  }
+ ]
+}

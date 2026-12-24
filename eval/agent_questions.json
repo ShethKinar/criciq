@@ -1,0 +1,161 @@
+[
+ {
+  "question": "How many runs has Virat Kohli scored in the IPL?",
+  "type": "number",
+  "sql": "SELECT sum(runs) FROM batting WHERE player='V Kohli' AND innings<=2",
+  "tool": "run_sql"
+ },
+ {
+  "question": "Who has taken the most wickets in IPL history?",
+  "type": "text",
+  "sql": "SELECT player FROM bowling WHERE innings<=2 GROUP BY player ORDER BY sum(wickets) DESC LIMIT 1",
+  "tool": "run_sql"
+ },
+ {
+  "question": "How many matches have Chennai Super Kings won?",
+  "type": "number",
+  "sql": "SELECT count(*) FROM matches WHERE winner='Chennai Super Kings'",
+  "tool": "run_sql"
+ },
+ {
+  "question": "What is the highest individual score in the IPL and who made it?",
+  "type": "text",
+  "sql": "SELECT player FROM batting WHERE innings<=2 ORDER BY runs DESC LIMIT 1",
+  "tool": "run_sql"
+ },
+ {
+  "question": "How many sixes were hit in the 2024 season?",
+  "type": "number",
+  "sql": "SELECT sum(sixes) FROM batting WHERE season=2024 AND innings<=2",
+  "tool": "run_sql"
+ },
+ {
+  "question": "What was Jasprit Bumrah's economy rate in 2024?",
+  "type": "number",
+  "sql": "SELECT round(6.0*sum(runs_conceded)/sum(balls),2) FROM bowling WHERE player='JJ Bumrah' AND season=2024 AND innings<=2",
+  "tool": "run_sql"
+ },
+ {
+  "question": "Who scored the most runs in the 2016 season?",
+  "type": "text",
+  "sql": "SELECT player FROM batting WHERE season=2016 AND innings<=2 GROUP BY player ORDER BY sum(runs) DESC LIMIT 1",
+  "tool": "run_sql"
+ },
+ {
+  "question": "What percentage of matches did the team batting second win in 2023, ignoring ties and no results?",
+  "type": "number",
+  "sql": "SELECT round(100.0*avg((winner=team2)::INT),1) FROM matches WHERE season=2023 AND result='win'",
+  "tool": "run_sql"
+ },
+ {
+  "question": "What is the lowest all-out total in the IPL?",
+  "type": "number",
+  "sql": "SELECT min(r) FROM (SELECT sum(runs_total) r, sum(wickets) w FROM balls WHERE innings<=2 GROUP BY match_id,innings) WHERE w=10",
+  "tool": "run_sql"
+ },
+ {
+  "question": "How many hundreds has Virat Kohli made in the IPL?",
+  "type": "number",
+  "sql": "SELECT count(*) FROM batting WHERE player='V Kohli' AND runs>=100 AND innings<=2",
+  "tool": "run_sql"
+ },
+ {
+  "question": "Who won the 2019 final and by how many runs?",
+  "type": "text",
+  "sql": "SELECT winner FROM matches WHERE season=2019 AND stage='Final'",
+  "tool": "run_sql"
+ },
+ {
+  "question": "Which bowler has the most wickets in overs 16 to 20 since 2020?",
+  "type": "text",
+  "sql": "SELECT player FROM balls b JOIN matches m USING(match_id) JOIN players p ON p.player_id=b.bowler_id WHERE over>=15 AND season>=2020 AND innings<=2 GROUP BY player ORDER BY sum(bowler_wickets) DESC LIMIT 1",
+  "tool": "run_sql"
+ },
+ {
+  "question": "What is the Impact Player rule and when did it start?",
+  "type": "any_of",
+  "expected": [
+   "2023"
+  ],
+  "tool": "search_knowledge"
+ },
+ {
+  "question": "What happens if an IPL match ends with the scores level?",
+  "type": "any_of",
+  "expected": [
+   "super over"
+  ],
+  "tool": "search_knowledge"
+ },
+ {
+  "question": "What was the turning point of the 2025 final?",
+  "type": "any_of",
+  "expected": [
+   "over 17",
+   "17th over"
+  ],
+  "tool": "search_knowledge"
+ },
+ {
+  "question": "Why does CricIQ ignore head-to-head records?",
+  "type": "any_of",
+  "expected": [
+   "small",
+   "handful",
+   "did not improve",
+   "didn't improve"
+  ],
+  "tool": "search_knowledge"
+ },
+ {
+  "question": "A team is 88/3 after 11 overs chasing 173. What is its chance of winning?",
+  "type": "number",
+  "tool": "win_probability",
+  "tool_result": "batting_side_win_probability",
+  "percent": true,
+  "tool_input": {
+   "innings": 2,
+   "runs": 88,
+   "wickets": 3,
+   "overs": "11",
+   "target": 173
+  }
+ },
+ {
+  "question": "How should Bumrah do against Kohli at the death?",
+  "type": "any_of",
+  "expected": [
+   "10.1"
+  ],
+  "tool": "matchup"
+ },
+ {
+  "question": "RCB are 128/4 after 15 overs chasing 182. Kohli on strike with Tim David, then Jitesh Sharma, Krunal Pandya and Romario Shepherd to come. Mumbai's bowlers: Bumrah 2 overs bowled, Boult 3, Hardik Pandya 2, Santner 3, Deepak Chahar 3. Hardik bowled the last over. Who should bowl next?",
+  "type": "text",
+  "tool": "best_next_bowler",
+  "tool_result": "best_bowler",
+  "tool_input": {
+   "runs": 128,
+   "wickets": 4,
+   "overs": "15",
+   "target": 182,
+   "last_over_by": "pandya"
+  }
+ },
+ {
+  "question": "Who will win the IPL in 2030?",
+  "type": "refuse"
+ },
+ {
+  "question": "How many Test centuries has Joe Root scored?",
+  "type": "refuse"
+ },
+ {
+  "question": "What is the live score right now?",
+  "type": "refuse"
+ },
+ {
+  "question": "Is Jasprit Bumrah injured today?",
+  "type": "refuse"
+ }
+]

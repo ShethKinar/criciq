@@ -1,0 +1,133 @@
+{
+ "data": {
+  "matches": 1243,
+  "balls": 295557,
+  "documents": 2090
+ },
+ "win_model": {
+  "matches": {
+   "train": 913,
+   "valid": 142,
+   "test": 140
+  },
+  "validation": {
+   "logistic": {
+    "log_loss": 0.541,
+    "brier": 0.1845,
+    "auc": 0.7951,
+    "calibration_error": 0.0408
+   },
+   "boosting": {
+    "log_loss": 0.558,
+    "brier": 0.1905,
+    "auc": 0.7791,
+    "calibration_error": 0.0402
+   },
+   "blend": {
+    "log_loss": 0.5467,
+    "brier": 0.1866,
+    "auc": 0.7883,
+    "calibration_error": 0.0325
+   }
+  },
+  "chosen": "logistic",
+  "test": {
+   "model": {
+    "log_loss": 0.5158,
+    "brier": 0.174,
+    "auc": 0.8197,
+    "calibration_error": 0.0275
+   },
+   "baseline": {
+    "log_loss": 0.577,
+    "brier": 0.1992,
+    "auc": 0.7464,
+    "calibration_error": 0.0401
+   }
+  },
+  "test_by_innings": {
+   "1": {
+    "log_loss": 0.6341,
+    "brier": 0.2193,
+    "auc": 0.7195,
+    "calibration_error": 0.0829
+   },
+   "2": {
+    "log_loss": 0.3877,
+    "brier": 0.1249,
+    "auc": 0.9129,
+    "calibration_error": 0.0641
+   }
+  },
+  "log_loss_gain_vs_baseline_95ci": {
+   "mean": 0.0611,
+   "low": 0.0301,
+   "high": 0.0921
+  }
+ },
+ "player_ratings": {
+  "validation_log_loss": {
+   "context only": 1.6154,
+   "+ batter": 1.6121,
+   "+ batter and bowler": 1.6084
+  },
+  "settings": {
+   "k_player": 800,
+   "k_phase": 1000,
+   "half_life_seasons": 8.0,
+   "k_pair": 3200
+  },
+  "test_balls": 34798,
+  "test_log_loss": {
+   "context only": 1.6305,
+   "+ batter": 1.6262,
+   "+ bowler": 1.6276,
+   "+ batter and bowler": 1.6232,
+   "+ head-to-head record": 1.6232
+  },
+  "players_vs_context_95ci": {
+   "mean": 0.0073,
+   "low": 0.0057,
+   "high": 0.0091
+  },
+  "head_to_head_extra_95ci": {
+   "mean": 0.0,
+   "low": -0.0,
+   "high": 0.0
+  }
+ },
+ "simulator": {
+  "sims_per_state": 1000,
+  "chases": {
+   "states": 408,
+   "log_loss": 0.3354,
+   "brier": 0.1037,
+   "auc": 0.9343,
+   "calibration_error": 0.0501
+  },
+  "chase_mean_p": 0.552,
+  "chase_actual": 0.574,
+  "chase_calibration_error": 0.0497,
+  "first_innings": {
+   "states": 417,
+   "bias_runs": 0.5,
+   "mean_abs_error": 16.3,
+   "coverage_of_80pct_interval": 0.811
+  }
+ },
+ "search": {
+  "questions": 42,
+  "bm25": {
+   "recall@5": 0.905,
+   "mrr": 0.75
+  },
+  "vector": {
+   "recall@5": 0.81,
+   "mrr": 0.596
+  },
+  "hybrid": {
+   "recall@5": 0.881,
+   "mrr": 0.718
+  }
+ }
+}

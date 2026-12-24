@@ -1,0 +1,19 @@
+.env
+.venv/
+.tools/
+data/
+models/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+# Private notes, not for GitHub
+INTERVIEW_GUIDE.md
+RESUME_ENTRY.tex
+HOW_IT_WORKS.md
+
+# Local tool settings
+.agents/
+.claude/
+.vscode/

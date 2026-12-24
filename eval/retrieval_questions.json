@@ -1,0 +1,170 @@
+[
+ {
+  "question": "Who lifted the trophy in 2008?",
+  "document": "season:2008"
+ },
+ {
+  "question": "champions of the 2013 season",
+  "document": "season:2013"
+ },
+ {
+  "question": "Which side took the title in 2022?",
+  "document": "season:2022"
+ },
+ {
+  "question": "orange cap leading run scorer 2016 season",
+  "document": "season:2016"
+ },
+ {
+  "question": "average first innings score in the 2024 season",
+  "document": "season:2024"
+ },
+ {
+  "question": "most wickets in the 2020 season",
+  "document": "season:2020"
+ },
+ {
+  "question": "What happens if both teams finish on the same score?",
+  "document": "note:ties-and-super-overs"
+ },
+ {
+  "question": "How many overs can one bowler bowl?",
+  "document": "note:overs-and-bowlers"
+ },
+ {
+  "question": "How many fielders can stand outside the circle in the first six overs?",
+  "document": "note:powerplay-and-fielding-limits"
+ },
+ {
+  "question": "Is a batter out if caught off a free hit?",
+  "document": "note:wides-and-no-balls"
+ },
+ {
+  "question": "When did teams start using a substitute specialist?",
+  "document": "note:impact-player"
+ },
+ {
+  "question": "How is the target changed when it rains?",
+  "document": "note:rain-and-dls"
+ },
+ {
+  "question": "how do you calculate runs conceded per over",
+  "document": "note:economy-rate"
+ },
+ {
+  "question": "What does a finisher do?",
+  "document": "note:anchor-and-finisher"
+ },
+ {
+  "question": "which overs count as the death",
+  "document": "note:death-overs"
+ },
+ {
+  "question": "Why does CricIQ ignore batter versus bowler history?",
+  "document": "note:head-to-head-records"
+ },
+ {
+  "question": "Does the model know about the pitch report or injuries?",
+  "document": "note:known-limits"
+ },
+ {
+  "question": "how are players with few balls rated fairly",
+  "document": "note:player-ratings-and-shrinkage"
+ },
+ {
+  "question": "How do you decide who should bowl the next over?",
+  "document": "note:simulator-and-captain-s-call"
+ },
+ {
+  "question": "What is a good score at a ground based on?",
+  "document": "note:par-score"
+ },
+ {
+  "question": "how is team strength measured",
+  "document": "note:elo-team-strength"
+ },
+ {
+  "question": "Gayle 175 against Pune Warriors",
+  "document": "match:598027"
+ },
+ {
+  "question": "Brendon McCullum's 158 in the very first IPL match",
+  "document": "match:335982"
+ },
+ {
+  "question": "Alzarri Joseph six wickets for 12 runs",
+  "document": "match:1178394"
+ },
+ {
+  "question": "RCB bowled out for 49 by Kolkata",
+  "document": "match:1082617"
+ },
+ {
+  "question": "Sunrisers 287 against Bengaluru",
+  "document": "match:1426268"
+ },
+ {
+  "question": "2019 final decided by one run Mumbai Chennai",
+  "document": "match:1181768"
+ },
+ {
+  "question": "Rajasthan all out 59 against Bengaluru in 2023",
+  "document": "match:1359534"
+ },
+ {
+  "question": "Mumbai beat Delhi by 146 runs",
+  "document": "match:1082635"
+ },
+ {
+  "question": "Akash Madhwal 5/5 eliminator against Lucknow",
+  "document": "match:1370351"
+ },
+ {
+  "question": "KL Rahul 132 against RCB in 2020",
+  "document": "match:1216510"
+ },
+ {
+  "question": "Sohail Tanvir 6/14 against Chennai",
+  "document": "match:336005"
+ },
+ {
+  "question": "2025 final Bengaluru against Punjab",
+  "document": "match:1473511"
+ },
+ {
+  "question": "Kumble 5/5 against Rajasthan",
+  "document": "match:392182"
+ },
+ {
+  "question": "Adam Zampa six wicket haul",
+  "document": "match:980979"
+ },
+ {
+  "question": "Super Over Mumbai Punjab October 2020",
+  "document": "match:1216517"
+ },
+ {
+  "question": "MS Dhoni career",
+  "document": "player:4a8a2e3b"
+ },
+ {
+  "question": "How many wickets has Bumrah taken overall?",
+  "document": "player:462411b3"
+ },
+ {
+  "question": "Sunil Narine batting and bowling record",
+  "document": "player:9d430b40"
+ },
+ {
+  "question": "Chris Gayle career sixes",
+  "document": "player:db584dad"
+ },
+ {
+  "question": "Lasith Malinga economy over his career",
+  "document": "player:a12e1d51"
+ },
+ {
+  "question": "which teams did Yuvraj Singh play for",
+  "document": "player:1c914163"
+ }
+]
